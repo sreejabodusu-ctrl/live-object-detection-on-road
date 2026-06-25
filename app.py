@@ -122,7 +122,7 @@ class VideoProcessor(VideoProcessorBase):
         img = frame.to_ndarray(format="bgr24")
 
         # Resize for better display quality
-      img = cv2.resize(img, (1920, 1080))
+      img = cv2.resize(img, (1280, 720))
 
         results = model.predict(
             img,
